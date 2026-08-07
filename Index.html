@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agriculture Seed Sales Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>🌾 Agriculture Seed Sales Dashboard</h1>
+    </header>
+
+    <!-- KPI Cards -->
+    <section class="cards">
+
+        <div class="card">
+            <h3>Total Revenue</h3>
+            <h2 id="totalRevenue">₹0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Orders</h3>
+            <h2 id="totalOrders">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Average Sale</h3>
+            <h2 id="averageSale">₹0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Quantity</h3>
+            <h2 id="totalQuantity">0 kg</h2>
+        </div>
+
+    </section>
+
+    <!-- Charts -->
+    <section class="dashboard">
+
+        <div class="chart-box">
+            <h2>Sales by Seed Type</h2>
+            <canvas id="seedChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h2>Salesperson Performance</h2>
+            <canvas id="salespersonChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h2>Payment Mode Distribution</h2>
+            <canvas id="paymentChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h2>Daily Sales Trend</h2>
+            <canvas id="dailySalesChart"></canvas>
+        </div>
+
+        <div class="chart-box full-width">
+            <h2>Brand vs Season Sales</h2>
+            <canvas id="brandSeasonChart"></canvas>
+        </div>
+
+        <div class="chart-box full-width">
+            <h2>Quantity by Seed Type</h2>
+            <canvas id="quantityChart"></canvas>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Agriculture Dashboard | Created by Pruthiraj Singh</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

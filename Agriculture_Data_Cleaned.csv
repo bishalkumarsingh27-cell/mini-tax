@@ -1,0 +1,71 @@
+Invoice ID,Date,Farmer Name,Village,Seed Type,Variety,Brand,Season,Qty (kg),Price/kg,Payment,Salesperson,Stock Before,Stock After,Total
+INV001,01-Jul-26,Ramesh,Rampur,Paddy,Swarna,AgriGold,Kharif,20,85,Cash,Rahul,500,480,1700
+INV002,01-Jul-26,Suresh,Lakshmi Nagar,Maize,Pioneer 3396,Pioneer,Kharif,15,210,UPI,Amit,400,385,3150
+INV003,02-Jul-26,Mahesh,Green Village,Groundnut,JL24,Nuziveedu,Kharif,25,160,Cash,Priya,350,325,4000
+INV004,02-Jul-26,Raju,Rampur,Cotton,Bunny Bt,Rasi,Kharif,10,950,Credit,Neha,150,140,9500
+INV005,03-Jul-26,Anil,Krishna Pur,Mustard,Pusa Bold,National Seeds,Rabi,18,140,Cash,Rahul,280,262,2520
+INV006,03-Jul-26,Ganesh,Lakshmi Nagar,Wheat,HD2967,UPL,Rabi,30,65,Card,Amit,600,570,1950
+INV007,04-Jul-26,Karan,Shanti Nagar,Rice,IR64,Bayer,Kharif,12,95,UPI,Priya,450,438,1140
+INV008,04-Jul-26,Mohan,Rampur,Soybean,JS335,Mahyco,Kharif,22,180,Cash,Neha,300,278,3960
+INV009,05-Jul-26,Ajay,Green Village,Sunflower,Morden,Syngenta,Rabi,15,220,Credit,Rahul,250,235,3300
+INV010,05-Jul-26,Deepak,Krishna Pur,Tomato,Arka Rakshak,Namdhari,Zaid,8,650,UPI,Amit,120,112,5200
+INV011,06-Jul-26,sanjib,Rampur,Chilli,Tejaswini,East West,Zaid,6,780,Cash,Priya,100,94,4680
+INV012,06-Jul-26,Sanjay,Lakshmi Nagar,Brinjal,Bhagyamati,Nunhems,Zaid,5,520,Card,Neha,90,85,2600
+INV013,07-Jul-26,Naresh,Green Village,Onion,Agrifound,National Seeds,Rabi,18,210,Cash,Rahul,200,182,3780
+INV014,07-Jul-26,Harish,Rampur,Pea,Arkel,UPL,Rabi,12,170,UPI,Amit,220,208,2040
+INV015,08-Jul-26,Rohan,Krishna Pur,Cabbage,Golden Acre,Syngenta,Zaid,10,340,Cash,Priya,150,140,3400
+INV016,08-Jul-26,Bikash,Shanti Nagar,Cauliflower,Pusa Snowball,Bayer,Zaid,9,360,Credit,Neha,140,131,3240
+INV017,09-Jul-26,Prakash,Rampur,Paddy,MTU1010,AgriGold,Kharif,35,88,Cash,Rahul,480,445,3080
+INV018,10-Jul-26,Kishore,Green Village,Maize,DKC9144,Dekalb,Kharif,18,240,Card,Amit,350,332,4320
+INV019,11-Jul-26,Dinesh,Lakshmi Nagar,Wheat,PBW343,UPL,Rabi,25,68,UPI,Priya,570,545,1700
+INV020,12-Jul-26,Arjun,Krishna Pur,Mustard,RH30,National Seeds,Rabi,20,145,Cash,Neha,262,242,2900
+INV021,13-Jul-26,Nitin,Rajapur,Paddy,Samba Mahsuri,Bayer,Kharif,28,92,Cash,Rahul,500,472,2576
+INV022,14-Jul-26,Sunil,Jagannathpur,Maize,NK6240,Syngenta,Kharif,16,235,UPI,Amit,420,404,3760
+INV023,15-Jul-26,Ashok,Badapada,Groundnut,TG37A,Nuziveedu,Kharif,24,168,Card,Neha,310,286,4032
+INV024,16-Jul-26,Manoj,Sundarpur,Cotton,RCH659,Rasi,Kharif,9,1020,Credit,Priya,180,171,9180
+INV025,17-Jul-26,Debasis,Nuagaon,Wheat,HD3086,UPL,Rabi,40,70,Cash,Rahul,650,610,2800
+INV026,18-Jul-26,Pradeep,Haripur,Mustard,Varuna,National Seeds,Rabi,22,155,UPI,Amit,300,278,3410
+INV027,19-Jul-26,Biswajit,Chandipur,Soybean,MACS1407,Mahyco,Kharif,18,185,Cash,Neha,340,322,3330
+INV028,20-Jul-26,Gopal,Ranipur,Tomato,Abhinav,Seminis,Zaid,7,690,Card,Priya,110,103,4830
+INV029,21-Jul-26,Jagannath,Belgaon,Chilli,Indam5,East West,Zaid,8,760,Cash,Rahul,130,122,6080
+INV030,22-Jul-26,Rohit,Kamalpur,Brinjal,Arka Nidhi,Nunhems,Zaid,6,510,UPI,Amit,95,89,3060
+INV031,23-Jul-26,Soumya,Haripur,Onion,N53,National Seeds,Rabi,20,225,Cash,Neha,240,220,4500
+INV032,24-Jul-26,Lokesh,Rajapur,Pea,Bonneville,UPL,Rabi,15,175,Credit,Priya,260,245,2625
+INV033,25-Jul-26,Tapan,Nuagaon,Cabbage,Pride of India,Syngenta,Zaid,12,345,Cash,Rahul,180,168,4140
+INV034,26-Jul-26,Kailash,Sundarpur,Cauliflower,White Ball,Bayer,Zaid,11,355,Card,Amit,170,159,3905
+INV035,27-Jul-26,Dharmendra,Rampur,Paddy,IR36,AgriGold,Kharif,32,90,Cash,Neha,520,488,2880
+INV036,28-Jul-26,Pankaj,Lakshmi Nagar,Maize,DKC7074,Dekalb,Kharif,20,245,UPI,Priya,410,390,4900
+INV037,29-Jul-26,Satya,Green Village,Sunflower,KBSH44,Syngenta,Rabi,14,235,Cash,Rahul,260,246,3290
+INV038,30-Jul-26,Rupesh,Krishna Pur,Rice,BPT5204,Bayer,Kharif,26,98,Card,Amit,480,454,2548
+INV039,31-Jul-26,Mukesh,Jagannathpur,Cotton,Ankur651,Ankur,Kharif,13,970,Credit,Neha,210,197,12610
+INV040,01-Aug-26,Ananta,Badapada,Wheat,PBW725,UPL,Rabi,34,72,Cash,Priya,600,566,2448
+INV041,02-Aug-26,Bharat,Chandipur,Mustard,Kranti,National Seeds,Rabi,19,150,UPI,Rahul,280,261,2850
+INV042,03-Aug-26,Dilip,Ranipur,Paddy,Swarna Sub1,AgriGold,Kharif,30,93,Cash,Amit,540,510,2790
+INV043,04-Aug-26,Hemant,Kamalpur,Groundnut,GG20,Nuziveedu,Kharif,27,172,Card,Neha,360,333,4644
+INV044,05-Aug-26,Rakesh,Belgaon,Soybean,RVS2001,Mahyco,Kharif,21,190,Cash,Priya,320,299,3990
+INV045,06-Aug-26,Sanjib,Rajapur,Tomato,NS4266,Namdhari,Zaid,9,640,UPI,Rahul,125,116,5760
+INV046,07-Aug-26,Krishna,Nuagaon,Chilli,US611,East West,Zaid,5,820,Credit,Amit,105,100,4100
+INV047,08-Aug-26,Abhijit,Haripur,Brinjal,Long Purple,Nunhems,Zaid,8,495,Cash,Neha,118,110,3960
+INV048,09-Aug-26,Suraj,Sundarpur,Onion,Bhima Super,National Seeds,Rabi,16,230,Card,Priya,215,199,3680
+INV049,10-Aug-26,Pramod,Rampur,Pea,Lincoln,UPL,Rabi,14,178,Cash,Rahul,235,221,2492
+INV050,11-Aug-26,Girish,Green Village,Cabbage,Green Express,Syngenta,Zaid,13,350,UPI,Amit,195,182,4550
+INV051,12-Aug-26,Chandan,Krishna Pur,Cauliflower,PSB16,Bayer,Zaid,10,370,Cash,Neha,160,150,3700
+INV052,13-Aug-26,Sudhir,Jagannathpur,Paddy,Rajendra Mahsuri,AgriGold,Kharif,24,91,Card,Priya,500,476,2184
+INV053,14-Aug-26,Bablu,Lakshmi Nagar,Maize,900M Gold,Pioneer,Kharif,19,228,Cash,Rahul,390,371,4332
+INV054,15-Aug-26,Narayan,Badapada,Groundnut,K6,Nuziveedu,Kharif,26,166,UPI,Amit,330,304,4316
+INV055,16-Aug-26,Akash,Ranipur,Cotton,Super Bt,Rasi,Kharif,11,990,Credit,Neha,165,154,10890
+INV056,17-Aug-26,Sameer,Haripur,Wheat,DBW187,UPL,Rabi,38,74,Cash,Priya,620,582,2812
+INV057,18-Aug-26,Ajit,Chandipur,Mustard,Rohini,National Seeds,Rabi,21,148,Cash,Rahul,290,269,3108
+INV058,19-Aug-26,Rabindra,Kamalpur,Sunflower,Surya,Syngenta,Rabi,17,226,UPI,Amit,240,223,3842
+INV059,20-Aug-26,Bimal,Belgaon,Rice,Sona Masuri,Bayer,Kharif,23,96,Card,Neha,455,432,2208
+INV060,21-Aug-26,Kartik,Sundarpur,Tomato,US440,Seminis,Zaid,10,675,Cash,Priya,130,120,6750
+INV061,22-Aug-26,Partha,Rajapur,Chilli,Hybrid99,East West,Zaid,7,805,UPI,Rahul,112,105,5635
+INV062,23-Aug-26,Sushil,Nuagaon,Brinjal,Arka Shirish,Nunhems,Zaid,9,515,Cash,Amit,125,116,4635
+INV063,24-Aug-26,Prasant,Rampur,Onion,Bhima Red,National Seeds,Rabi,18,218,Card,Neha,205,187,3924
+INV064,25-Aug-26,Milan,Green Village,Pea,Azad P1,UPL,Rabi,16,182,Cash,Priya,250,234,2912
+INV065,26-Aug-26,Debendra,Krishna Pur,Cabbage,Atlas,Syngenta,Zaid,11,360,UPI,Rahul,170,159,3960
+INV066,27-Aug-26,Shankar,Lakshmi Nagar,Cauliflower,Improved Japanese,Bayer,Zaid,8,380,Cash,Amit,145,137,3040
+INV067,28-Aug-26,Umesh,Badapada,Paddy,CR Dhan 312,AgriGold,Kharif,36,94,Card,Neha,540,504,3384
+INV068,29-Aug-26,Subhash,Ranipur,Maize,DKC9081,Dekalb,Kharif,22,238,Cash,Priya,400,378,5236
+INV069,30-Aug-26,Bikram,Haripur,Groundnut,TMV2,Nuziveedu,Kharif,29,170,UPI,Rahul,350,321,4930
+INV070,31-Aug-26,Manas,Chandipur,Mustard,Pusa Vijay,National Seeds,Rabi,24,152,Cash,Amit,300,276,3648
